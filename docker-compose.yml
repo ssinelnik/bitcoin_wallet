@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  bitcoin-wallet:
+    build: .
+    volumes:
+      - ./storage:/app/storage
+    environment:
+      - MEMPOOL_API_URL=https://mempool.space/signet/api
+    stdin_open: true
+    tty: true
